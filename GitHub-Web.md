@@ -4,6 +4,8 @@
 2. Fill in your `Repository name` with your `Owner` name.
 3. Check `Initialize this repository with a README`
 4. Click `Create Repository`.
+5. Travel to your new repository
+6. Modify your `README.md` to your heart's content.
 
 ---
 
