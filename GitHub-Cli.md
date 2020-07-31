@@ -1,0 +1,19 @@
+#### Via GitHub Cli
+
+<span align="center">
+
+![Creating a repo using the GitHub command line tool](https://i.imgur.com/rFvW1Tv.png)
+
+![GitHub command-line tool creating repo after answering yes on prompt](https://i.imgur.com/FKhXFiQ.png)
+
+![Travel into the newly created folder and write your read me file](https://i.imgur.com/gNo5EwI.png)
+
+![Using git status to check the git workspace](https://i.imgur.com/Qpjro49.png)
+
+![Use git add to stage the file to your git workspace](https://i.imgur.com/NP17UJP.png)
+
+![Use git commit to commit your read me to your local workspace](https://i.imgur.com/fn93CCu.png)
+
+![Use git push to push your workspace to your newly created GitHub repo](https://i.imgur.com/pSLbRff.png)
+
+</span>
