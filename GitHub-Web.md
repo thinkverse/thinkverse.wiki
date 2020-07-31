@@ -1,9 +1,3 @@
-###### So you want to create your own GitHub profile? Awesome.🤘
-
-### 🎉 Creating your own GitHub profile.
-
-Creating one isn't hard, actually, the steps you need to follow are simple.
-
 #### Via GitHub Web
 
 1. Travel to [Create a new repository](https://github.com/new).
